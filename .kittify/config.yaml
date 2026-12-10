@@ -1,0 +1,17 @@
+project:
+  uuid: 96ed8fcb-db71-4608-9525-261d1c381f41
+  slug: lesecoach-v3
+  node_id: ea82c90b5bc5
+  build_id: 99f59b64-220e-550f-bba1-101eed5102e0
+mission_type_activations:
+- software-dev
+- documentation
+- research
+- plan
+vcs:
+  type: git
+agents:
+  available:
+  - antigravity
+  auto_commit: true
+  lint_on_edit: false

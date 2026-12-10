@@ -71,5 +71,5 @@
 - **Subtasks**:
   - [ ] `T017` `OtterWakeup.svelte` (45s-Einstufung mit 5 Zauberwörtern & Eltern-Tipp „Geschafft ✓“ / „Hilfe 🦦“) und `HomeView.svelte` (Themenwahl, Kapitel-Übersicht, dezentes Eltern-Menü)
   - [ ] `T018` `AnchorPreview.svelte` (15s-Ankerwort-Vorschau in `#2563EB` / `#DC2626` Silbenfärbung) und `ReadingView.svelte` (paginiert 3–4 Sätze/Seite, Karaoke gelb, blau/rote Zielwort-Silben, Touch-Zonen unten + 4s-Stille-Hinweis ohne Wackeln)
-  - [ ] `T019` `ChapterComplete.svelte` (Nachlese der Hilfe-Wörter, ruhiger Stempel, Kapitel-Vorschau, „Direkt weiter zu Kapitel X →“ vs. „Für heute fertig“) & `src/App.svelte` Routing
+  - [ ] `T019` `ChapterComplete.svelte` (Nachlese der Hilfe-Wörter, ruhiger Stempel, Kapitel-Vorschau, „Direkt weiter zu Kapitel X →“ vs. „Für heute fertig“) & `src/lib/components/AppRouter.svelte` Routing
   - [ ] `T020` Gesamtverifikation (`npm run test`, `npm run check`, `npm run build`) sowie Review-Subagent-Prüfung (`git diff`, Kapitel-Natürlichkeit, Build)

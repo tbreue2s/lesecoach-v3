@@ -1,24 +1,42 @@
 ---
-work_package_id: "WP04"
-title: "Offline-Audio-Engine, Buch-Loader, Otter-Weckspiel & Adaptiver State"
+work_package_id: WP04
+title: Offline-Audio-Engine, Buch-Loader, Otter-Weckspiel & Adaptiver State
 dependencies:
-  - "WP03"
-planning_base_branch: "feat/lesecoach-v3-mvp"
-merge_target_branch: "feat/lesecoach-v3-mvp"
-branch_strategy: "Planning artifacts were generated on feat/lesecoach-v3-mvp; completed changes must merge back into feat/lesecoach-v3-mvp."
+- WP03
+requirement_refs:
+- FR-006
+- FR-007
+- FR-010
+- NFR-001
+- NFR-002
+- C-001
+planning_base_branch: feat/lesecoach-v3-mvp
+merge_target_branch: feat/lesecoach-v3-mvp
+branch_strategy: Planning artifacts for this mission were generated on feat/lesecoach-v3-mvp. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into feat/lesecoach-v3-mvp unless the human explicitly redirects the landing branch.
 subtasks:
-  - "T013"
-  - "T014"
-  - "T015"
-  - "T016"
-phase: "Phase 4 - Offline-Player-Core & Adaptiver State"
-assignee: ""
-agent: ""
-shell_pid: ""
+- T013
+- T014
+- T015
+- T016
+phase: Phase 4 - Offline-Player-Core & Adaptiver State
 history:
-  - timestamp: "2026-12-10T14:55:00Z"
-    agent: "system"
-    action: "Prompt generated via /spec-kitty.tasks"
+- timestamp: '2026-12-10T14:55:00Z'
+  agent: system
+  action: Prompt generated via /spec-kitty.tasks
+authoritative_surface: src/lib/services/
+create_intent:
+- tests/audioEngine.test.ts
+- tests/profileStore.test.ts
+execution_mode: code_change
+owned_files:
+- src/lib/types/**
+- src/lib/data/**
+- src/lib/services/**
+- src/lib/stores/**
+- tests/audioEngine.test.ts
+- tests/profileStore.test.ts
+tags: []
+tracker_refs: []
 ---
 
 # Work Package Prompt: WP04 – Offline-Audio-Engine, Buch-Loader, Otter-Weckspiel & Adaptiver State

@@ -1,24 +1,42 @@
 ---
-work_package_id: "WP03"
-title: "Mini-Buch- & Kapitel-Generator, HD-TTS Pre-Baking & Pilotbuch"
+work_package_id: WP03
+title: Mini-Buch- & Kapitel-Generator, HD-TTS Pre-Baking & Pilotbuch
 dependencies:
-  - "WP02"
-planning_base_branch: "feat/lesecoach-v3-mvp"
-merge_target_branch: "feat/lesecoach-v3-mvp"
-branch_strategy: "Planning artifacts were generated on feat/lesecoach-v3-mvp; completed changes must merge back into feat/lesecoach-v3-mvp."
+- WP02
+requirement_refs:
+- FR-003
+- FR-004
+- FR-005
+- FR-012
+- C-003
+- C-004
+planning_base_branch: feat/lesecoach-v3-mvp
+merge_target_branch: feat/lesecoach-v3-mvp
+branch_strategy: Planning artifacts for this mission were generated on feat/lesecoach-v3-mvp. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into feat/lesecoach-v3-mvp unless the human explicitly redirects the landing branch.
 subtasks:
-  - "T009"
-  - "T010"
-  - "T011"
-  - "T012"
-phase: "Phase 3 - Mini-Buch-Generator, HD-Audio & Pilotbuch"
-assignee: ""
-agent: ""
-shell_pid: ""
+- T009
+- T010
+- T011
+- T012
+phase: Phase 3 - Mini-Buch-Generator, HD-Audio & Pilotbuch
 history:
-  - timestamp: "2026-12-10T14:55:00Z"
-    agent: "system"
-    action: "Prompt generated via /spec-kitty.tasks"
+- timestamp: '2026-12-10T14:55:00Z'
+  agent: system
+  action: Prompt generated via /spec-kitty.tasks
+authoritative_surface: src/lib/books/
+create_intent:
+- scripts/lib/tts-client.mjs
+- scripts/create-book.mjs
+- tests/bookLoader.test.ts
+execution_mode: code_change
+owned_files:
+- scripts/lib/tts-client.mjs
+- scripts/create-book.mjs
+- src/lib/books/**
+- public/audio/**
+- tests/bookLoader.test.ts
+tags: []
+tracker_refs: []
 ---
 
 # Work Package Prompt: WP03 – Mini-Buch- & Kapitel-Generator, HD-TTS Pre-Baking & Pilotbuch

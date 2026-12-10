@@ -1,24 +1,46 @@
 ---
-work_package_id: "WP02"
-title: "Deterministische Wort-Matrix, Stufen-Filter & Satzende-Parser"
+work_package_id: WP02
+title: Deterministische Wort-Matrix, Stufen-Filter & Satzende-Parser
 dependencies:
-  - "WP01"
-planning_base_branch: "feat/lesecoach-v3-mvp"
-merge_target_branch: "feat/lesecoach-v3-mvp"
-branch_strategy: "Planning artifacts were generated on feat/lesecoach-v3-mvp; completed changes must merge back into feat/lesecoach-v3-mvp."
+- WP01
+requirement_refs:
+- FR-001
+- FR-002
+- FR-004
+- NFR-004
+- C-002
+planning_base_branch: feat/lesecoach-v3-mvp
+merge_target_branch: feat/lesecoach-v3-mvp
+branch_strategy: Planning artifacts for this mission were generated on feat/lesecoach-v3-mvp. During /spec-kitty.implement this WP may branch from a dependency-specific base, but completed changes must merge back into feat/lesecoach-v3-mvp unless the human explicitly redirects the landing branch.
 subtasks:
-  - "T005"
-  - "T006"
-  - "T007"
-  - "T008"
-phase: "Phase 2 - Deterministische Sprach-Regeln & Wortmatrix"
-assignee: ""
-agent: ""
-shell_pid: ""
+- T005
+- T006
+- T007
+- T008
+phase: Phase 2 - Deterministische Sprach-Regeln & Wortmatrix
 history:
-  - timestamp: "2026-12-10T14:55:00Z"
-    agent: "system"
-    action: "Prompt generated via /spec-kitty.tasks"
+- timestamp: '2026-12-10T14:55:00Z'
+  agent: system
+  action: Prompt generated via /spec-kitty.tasks
+authoritative_surface: src/lib/core/
+create_intent:
+- src/lib/core/levelRules.d.ts
+- src/lib/core/levelRules.js
+- scripts/lib/env.mjs
+- scripts/build-wordlist.mjs
+- scripts/wordlist.json
+- tests/levelRules.test.ts
+execution_mode: code_change
+owned_files:
+- src/lib/core/levelRules.d.ts
+- src/lib/core/levelRules.js
+- scripts/lib/env.mjs
+- scripts/build-wordlist.mjs
+- scripts/wordlist.json
+- tests/levelRules.test.ts
+- tests/levelRules.test.ts
+tags: []
+tracker_refs: []
 ---
 
 # Work Package Prompt: WP02 – Deterministische Wort-Matrix, Stufen-Filter & Satzende-Parser

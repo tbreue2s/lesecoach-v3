@@ -1,0 +1,67 @@
+{
+  "id": "drachen_zauberer-stufe-1",
+  "themeId": "drachen_zauberer",
+  "themeLabel": "Zauberer & Drachen",
+  "level": 1,
+  "title": "Zauberer Miro und der kleine Drache",
+  "anchorWords": [
+    {
+      "word": "Besen",
+      "syllables": [
+        "Be",
+        "sen"
+      ]
+    },
+    {
+      "word": "Kater",
+      "syllables": [
+        "Ka",
+        "ter"
+      ]
+    },
+    {
+      "word": "Kugel",
+      "syllables": [
+        "Ku",
+        "gel"
+      ]
+    },
+    {
+      "word": "Ofen",
+      "syllables": [
+        "O",
+        "fen"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "Das Geheimnis im Ofen",
+      "file": "chapter-01.json",
+      "sentenceCount": 17,
+      "childWordCount": 9
+    },
+    {
+      "chapterNumber": 2,
+      "title": "Ein hungriger Gast",
+      "file": "chapter-02.json",
+      "sentenceCount": 17,
+      "childWordCount": 10
+    },
+    {
+      "chapterNumber": 3,
+      "title": "Wirbel im Zauberhaus",
+      "file": "chapter-03.json",
+      "sentenceCount": 17,
+      "childWordCount": 9
+    },
+    {
+      "chapterNumber": 4,
+      "title": "Kuscheln am Kaminfeuer",
+      "file": "chapter-04.json",
+      "sentenceCount": 17,
+      "childWordCount": 9
+    }
+  ]
+}

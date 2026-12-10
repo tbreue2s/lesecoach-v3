@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "mission_slug": "lesecoach-v3-mvp-01M9G3NW",
+  "mission_id": "01M9G3NW0WYQ710AHP0TCZSAD5",
+  "mission_branch": "kitty/mission-lesecoach-v3-mvp-01M9G3NW",
+  "target_branch": "feat/lesecoach-v3-mvp",
+  "lanes": [
+    {
+      "lane_id": "lane-a",
+      "wp_ids": [
+        "WP01"
+      ],
+      "write_scope": [
+        ".env.example",
+        ".github/workflows/deploy.yml",
+        "index.html",
+        "package.json",
+        "public/apple-touch-icon.png",
+        "public/favicon.svg",
+        "public/pwa-192x192.png",
+        "public/pwa-512x512.png",
+        "public/pwa-icon.svg",
+        "public/pwa-maskable-192x192.png",
+        "public/pwa-maskable-512x512.png",
+        "src/App.svelte",
+        "src/app.css",
+        "src/main.ts",
+        "svelte.config.js",
+        "tsconfig.json",
+        "vite.config.ts",
+        "vitest.config.ts"
+      ],
+      "predicted_surfaces": [
+        "api"
+      ],
+      "depends_on_lanes": [],
+      "parallel_group": 0
+    },
+    {
+      "lane_id": "lane-b",
+      "wp_ids": [
+        "WP02"
+      ],
+      "write_scope": [
+        "scripts/build-wordlist.mjs",
+        "scripts/lib/env.mjs",
+        "scripts/wordlist.json",
+        "src/lib/core/levelRules.d.ts",
+        "src/lib/core/levelRules.js",
+        "tests/levelRules.test.ts"
+      ],
+      "predicted_surfaces": [],
+      "depends_on_lanes": [
+        "lane-a"
+      ],
+      "parallel_group": 1
+    },
+    {
+      "lane_id": "lane-c",
+      "wp_ids": [
+        "WP03"
+      ],
+      "write_scope": [
+        "public/audio/**",
+        "scripts/create-book.mjs",
+        "scripts/lib/tts-client.mjs",
+        "src/lib/books/**",
+        "tests/bookLoader.test.ts"
+      ],
+      "predicted_surfaces": [
+        "api"
+      ],
+      "depends_on_lanes": [
+        "lane-b"
+      ],
+      "parallel_group": 2
+    },
+    {
+      "lane_id": "lane-d",
+      "wp_ids": [
+        "WP04"
+      ],
+      "write_scope": [
+        "src/lib/data/**",
+        "src/lib/services/**",
+        "src/lib/stores/**",
+        "src/lib/types/**",
+        "tests/audioEngine.test.ts",
+        "tests/profileStore.test.ts"
+      ],
+      "predicted_surfaces": [
+        "api",
+        "tracker-integration"
+      ],
+      "depends_on_lanes": [
+        "lane-c"
+      ],
+      "parallel_group": 3
+    },
+    {
+      "lane_id": "lane-e",
+      "wp_ids": [
+        "WP05"
+      ],
+      "write_scope": [
+        "src/lib/components/**"
+      ],
+      "predicted_surfaces": [
+        "api",
+        "app-shell"
+      ],
+      "depends_on_lanes": [
+        "lane-d"
+      ],
+      "parallel_group": 4
+    }
+  ],
+  "computed_at": "2026-12-10T13:56:57.267396+00:00",
+  "computed_from": "dependency_graph+ownership",
+  "planning_artifact_wps": [],
+  "planning_commit_sha": "acbe6f7b2f6b169fcec71b0f3704d5f33fec1f88"
+}

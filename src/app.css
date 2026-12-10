@@ -1,0 +1,58 @@
+/* Ruhiges Buchseiten-Design (#FBF9F5 Creme, kein reines Weiß, kein Dark Mode) */
+:root {
+  --color-page-bg: #FBF9F5;
+  --color-surface-card: #F5EFE6;
+  --color-surface-soft: #EDE5D8;
+  --color-surface-highlight: #FAF7F0;
+
+  --color-text-main: #2D3748;
+  --color-text-muted: #4A5568;
+  --color-text-subtle: #718096;
+
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-primary-soft: #EFF6FF;
+
+  --color-syllable-1: #2563EB;
+  --color-syllable-2: #DC2626;
+
+  --color-karaoke-bg: #FEF08A;
+  --color-accent-green: #276749;
+  --color-accent-green-soft: #E6F4EA;
+  --color-accent-amber: #B7791F;
+  --color-accent-amber-soft: #FEFCE8;
+
+  --color-border: #E2D9CC;
+  --color-border-focus: #2563EB;
+
+  --font-reading: 'Andika', 'Lexend', system-ui, -apple-system, sans-serif;
+  --font-ui: 'Lexend', 'Andika', system-ui, -apple-system, sans-serif;
+
+  --radius-lg: 1.25rem;
+  --radius-md: 0.875rem;
+  --radius-sm: 0.5rem;
+
+  --shadow-warm: 0 4px 14px rgba(74, 85, 104, 0.08);
+  --shadow-warm-lg: 0 10px 25px rgba(74, 85, 104, 0.12);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-page-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  touch-action: manipulation;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}

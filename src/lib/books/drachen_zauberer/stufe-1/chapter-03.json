@@ -1,0 +1,1105 @@
+{
+  "bookId": "drachen_zauberer-stufe-1",
+  "themeId": "drachen_zauberer",
+  "level": 1,
+  "chapterNumber": 3,
+  "title": "Wirbel im Zauberhaus",
+  "summarySoFar": "Zauberer Miro und sein Kater entdeckten im Ofen eine geheimnisvolle Kugel, aus der ein kleiner Drache schlüpfte. Das hungrige Wesen sorgte mit frechem Knabbern und rauchigen Niesern sogleich für ordentlich Wirbel in der Stube. Als der Drache schließlich übermütig durch das Zimmer sauste, verlor er den Halt und stürzte kopfüber auf den alten Ofen zu.",
+  "cliffhangerPreview": "Im großen Finale muss Miro sein ganzes magisches Können aufbieten, um den kleinen Drachen im letzten Moment abzufangen.",
+  "anchorWords": [
+    {
+      "word": "Besen",
+      "syllables": [
+        "Be",
+        "sen"
+      ]
+    },
+    {
+      "word": "Kater",
+      "syllables": [
+        "Ka",
+        "ter"
+      ]
+    },
+    {
+      "word": "Kugel",
+      "syllables": [
+        "Ku",
+        "gel"
+      ]
+    },
+    {
+      "word": "Ofen",
+      "syllables": [
+        "O",
+        "fen"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "fullText": "Miro schwang sich geschwind auf seinen verzauberten Besen.",
+      "appText": "Miro schwang sich geschwind auf seinen verzauberten",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s00.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Miro",
+          "startMs": 60,
+          "endMs": 740
+        },
+        {
+          "word": "schwang",
+          "startMs": 740,
+          "endMs": 1240
+        },
+        {
+          "word": "sich",
+          "startMs": 1240,
+          "endMs": 1560
+        },
+        {
+          "word": "geschwind",
+          "startMs": 1560,
+          "endMs": 2140
+        },
+        {
+          "word": "auf",
+          "startMs": 2140,
+          "endMs": 2440
+        },
+        {
+          "word": "seinen",
+          "startMs": 2440,
+          "endMs": 2840
+        },
+        {
+          "word": "verzauberten",
+          "startMs": 2840,
+          "endMs": 3740
+        }
+      ],
+      "targetWord": {
+        "word": "Besen",
+        "punctuation": ".",
+        "syllables": [
+          "Be",
+          "sen"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Besen_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Besen_full.mp3"
+      }
+    },
+    {
+      "index": 1,
+      "fullText": "Vorsichtig balancierte er hoch oben in der Luft, denn dort schwebte noch dicker Nebel.",
+      "appText": "Vorsichtig balancierte er hoch oben in der Luft, denn dort schwebte noch dicker",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s01.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Vorsichtig",
+          "startMs": 160,
+          "endMs": 980
+        },
+        {
+          "word": "balancierte",
+          "startMs": 1040,
+          "endMs": 1900
+        },
+        {
+          "word": "er",
+          "startMs": 1940,
+          "endMs": 2120
+        },
+        {
+          "word": "hoch",
+          "startMs": 2160,
+          "endMs": 2500
+        },
+        {
+          "word": "oben",
+          "startMs": 2520,
+          "endMs": 2900
+        },
+        {
+          "word": "in",
+          "startMs": 2920,
+          "endMs": 3040
+        },
+        {
+          "word": "der",
+          "startMs": 3040,
+          "endMs": 3180
+        },
+        {
+          "word": "Luft,",
+          "startMs": 3180,
+          "endMs": 3680
+        },
+        {
+          "word": "denn",
+          "startMs": 4020,
+          "endMs": 4240
+        },
+        {
+          "word": "dort",
+          "startMs": 4240,
+          "endMs": 4580
+        },
+        {
+          "word": "schwebte",
+          "startMs": 4600,
+          "endMs": 5160
+        },
+        {
+          "word": "noch",
+          "startMs": 5180,
+          "endMs": 5420
+        },
+        {
+          "word": "dicker",
+          "startMs": 5440,
+          "endMs": 5920
+        }
+      ],
+      "targetWord": {
+        "word": "Nebel",
+        "punctuation": ".",
+        "syllables": [
+          "Ne",
+          "bel"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Nebel_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Nebel_full.mp3"
+      }
+    },
+    {
+      "index": 2,
+      "fullText": "Unten tappte der schlaue Kater vergnügt über den knarrenden Boden.",
+      "appText": "Unten tappte der schlaue Kater vergnügt über den knarrenden",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s02.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Unten",
+          "startMs": 140,
+          "endMs": 580
+        },
+        {
+          "word": "tappte",
+          "startMs": 600,
+          "endMs": 1050
+        },
+        {
+          "word": "der",
+          "startMs": 1070,
+          "endMs": 1220
+        },
+        {
+          "word": "schlaue",
+          "startMs": 1220,
+          "endMs": 1740
+        },
+        {
+          "word": "Kater",
+          "startMs": 1740,
+          "endMs": 2220
+        },
+        {
+          "word": "vergnügt",
+          "startMs": 2350,
+          "endMs": 3020
+        },
+        {
+          "word": "über",
+          "startMs": 3100,
+          "endMs": 3420
+        },
+        {
+          "word": "den",
+          "startMs": 3420,
+          "endMs": 3620
+        },
+        {
+          "word": "knarrenden",
+          "startMs": 3620,
+          "endMs": 4242
+        }
+      ],
+      "targetWord": {
+        "word": "Boden",
+        "punctuation": ".",
+        "syllables": [
+          "Bo",
+          "den"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Boden_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Boden_full.mp3"
+      }
+    },
+    {
+      "index": 3,
+      "fullText": "Mit seinen weichen Pfoten rollte er die glänzende Kugel.",
+      "appText": "Mit seinen weichen Pfoten rollte er die glänzende",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s03.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Mit",
+          "startMs": 0,
+          "endMs": 210
+        },
+        {
+          "word": "seinen",
+          "startMs": 210,
+          "endMs": 570
+        },
+        {
+          "word": "weichen",
+          "startMs": 570,
+          "endMs": 980
+        },
+        {
+          "word": "Pfoten",
+          "startMs": 980,
+          "endMs": 1580
+        },
+        {
+          "word": "rollte",
+          "startMs": 1740,
+          "endMs": 2150
+        },
+        {
+          "word": "er",
+          "startMs": 2150,
+          "endMs": 2290
+        },
+        {
+          "word": "die",
+          "startMs": 2290,
+          "endMs": 2440
+        },
+        {
+          "word": "glänzende",
+          "startMs": 2440,
+          "endMs": 3090
+        }
+      ],
+      "targetWord": {
+        "word": "Kugel",
+        "punctuation": ".",
+        "syllables": [
+          "Ku",
+          "gel"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Kugel_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Kugel_full.mp3"
+      }
+    },
+    {
+      "index": 4,
+      "fullText": "Das runde Ding sauste im Sauseschritt quer durch die Bude.",
+      "appText": "Das runde Ding sauste im Sauseschritt quer durch die",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s04.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Das",
+          "startMs": 280,
+          "endMs": 500
+        },
+        {
+          "word": "runde",
+          "startMs": 520,
+          "endMs": 880
+        },
+        {
+          "word": "Ding",
+          "startMs": 920,
+          "endMs": 1300
+        },
+        {
+          "word": "sauste",
+          "startMs": 1460,
+          "endMs": 2060
+        },
+        {
+          "word": "im",
+          "startMs": 2120,
+          "endMs": 2280
+        },
+        {
+          "word": "Sauseschritt",
+          "startMs": 2300,
+          "endMs": 3100
+        },
+        {
+          "word": "quer",
+          "startMs": 3200,
+          "endMs": 3560
+        },
+        {
+          "word": "durch",
+          "startMs": 3580,
+          "endMs": 3900
+        },
+        {
+          "word": "die",
+          "startMs": 3920,
+          "endMs": 3910
+        }
+      ],
+      "targetWord": {
+        "word": "Bude",
+        "punctuation": ".",
+        "syllables": [
+          "Bu",
+          "de"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Bude_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Bude_full.mp3"
+      }
+    },
+    {
+      "index": 5,
+      "fullText": "Der kleine Drache flatterte vor Freude aufgeregt im Kreis.",
+      "appText": "Der kleine Drache flatterte vor Freude aufgeregt im Kreis.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s05.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Der",
+          "startMs": 200,
+          "endMs": 380
+        },
+        {
+          "word": "kleine",
+          "startMs": 380,
+          "endMs": 800
+        },
+        {
+          "word": "Drache",
+          "startMs": 800,
+          "endMs": 1340
+        },
+        {
+          "word": "flatterte",
+          "startMs": 1480,
+          "endMs": 2060
+        },
+        {
+          "word": "vor",
+          "startMs": 2060,
+          "endMs": 2280
+        },
+        {
+          "word": "Freude",
+          "startMs": 2280,
+          "endMs": 2800
+        },
+        {
+          "word": "aufgeregt",
+          "startMs": 2920,
+          "endMs": 3680
+        },
+        {
+          "word": "im",
+          "startMs": 3680,
+          "endMs": 3880
+        },
+        {
+          "word": "Kreis.",
+          "startMs": 3880,
+          "endMs": 4520
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 6,
+      "fullText": "Ein winziger Funke kitzelte den Zauberer an der Nase.",
+      "appText": "Ein winziger Funke kitzelte den Zauberer an der",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s06.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Ein",
+          "startMs": 180,
+          "endMs": 410
+        },
+        {
+          "word": "winziger",
+          "startMs": 410,
+          "endMs": 1130
+        },
+        {
+          "word": "Funke",
+          "startMs": 1130,
+          "endMs": 1730
+        },
+        {
+          "word": "kitzelte",
+          "startMs": 1960,
+          "endMs": 2590
+        },
+        {
+          "word": "den",
+          "startMs": 2590,
+          "endMs": 2770
+        },
+        {
+          "word": "Zauberer",
+          "startMs": 2770,
+          "endMs": 3530
+        },
+        {
+          "word": "an",
+          "startMs": 3530,
+          "endMs": 3730
+        },
+        {
+          "word": "der",
+          "startMs": 3730,
+          "endMs": 3910
+        }
+      ],
+      "targetWord": {
+        "word": "Nase",
+        "punctuation": ".",
+        "syllables": [
+          "Na",
+          "se"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Nase_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Nase_full.mp3"
+      }
+    },
+    {
+      "index": 7,
+      "fullText": "Miro lachte laut und warnte: „Flieg nicht so nah an das Sofa!“",
+      "appText": "Miro lachte laut und warnte: „Flieg nicht so nah an das Sofa!“",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s07.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Miro",
+          "startMs": 80,
+          "endMs": 500
+        },
+        {
+          "word": "lachte",
+          "startMs": 500,
+          "endMs": 950
+        },
+        {
+          "word": "laut",
+          "startMs": 950,
+          "endMs": 1380
+        },
+        {
+          "word": "und",
+          "startMs": 1380,
+          "endMs": 1620
+        },
+        {
+          "word": "warnte:",
+          "startMs": 1620,
+          "endMs": 2150
+        },
+        {
+          "word": "„Flieg",
+          "startMs": 2350,
+          "endMs": 2760
+        },
+        {
+          "word": "nicht",
+          "startMs": 2760,
+          "endMs": 3030
+        },
+        {
+          "word": "so",
+          "startMs": 3030,
+          "endMs": 3290
+        },
+        {
+          "word": "nah",
+          "startMs": 3290,
+          "endMs": 3650
+        },
+        {
+          "word": "an",
+          "startMs": 3650,
+          "endMs": 3820
+        },
+        {
+          "word": "das",
+          "startMs": 3820,
+          "endMs": 4020
+        },
+        {
+          "word": "Sofa!“",
+          "startMs": 4020,
+          "endMs": 4880
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 8,
+      "fullText": "Doch der übermütige Knirps schlug lieber einen kühnen Bogen.",
+      "appText": "Doch der übermütige Knirps schlug lieber einen kühnen",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s08.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Doch",
+          "startMs": 80,
+          "endMs": 320
+        },
+        {
+          "word": "der",
+          "startMs": 320,
+          "endMs": 440
+        },
+        {
+          "word": "übermütige",
+          "startMs": 440,
+          "endMs": 1240
+        },
+        {
+          "word": "Knirps",
+          "startMs": 1240,
+          "endMs": 1940
+        },
+        {
+          "word": "schlug",
+          "startMs": 2120,
+          "endMs": 2500
+        },
+        {
+          "word": "lieber",
+          "startMs": 2500,
+          "endMs": 2920
+        },
+        {
+          "word": "einen",
+          "startMs": 2920,
+          "endMs": 3180
+        },
+        {
+          "word": "kühnen",
+          "startMs": 3180,
+          "endMs": 3720
+        }
+      ],
+      "targetWord": {
+        "word": "Bogen",
+        "punctuation": ".",
+        "syllables": [
+          "Bo",
+          "gen"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Bogen_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Bogen_full.mp3"
+      }
+    },
+    {
+      "index": 9,
+      "fullText": "Er sauste im Sturzflug herab, leicht wie eine Feder.",
+      "appText": "Er sauste im Sturzflug herab, leicht wie eine",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s09.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Er",
+          "startMs": 140,
+          "endMs": 340
+        },
+        {
+          "word": "sauste",
+          "startMs": 340,
+          "endMs": 980
+        },
+        {
+          "word": "im",
+          "startMs": 980,
+          "endMs": 1180
+        },
+        {
+          "word": "Sturzflug",
+          "startMs": 1180,
+          "endMs": 1920
+        },
+        {
+          "word": "herab,",
+          "startMs": 1920,
+          "endMs": 2480
+        },
+        {
+          "word": "leicht",
+          "startMs": 2780,
+          "endMs": 3200
+        },
+        {
+          "word": "wie",
+          "startMs": 3200,
+          "endMs": 3440
+        },
+        {
+          "word": "eine",
+          "startMs": 3440,
+          "endMs": 3680
+        }
+      ],
+      "targetWord": {
+        "word": "Feder",
+        "punctuation": ".",
+        "syllables": [
+          "Fe",
+          "der"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Feder_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Feder_full.mp3"
+      }
+    },
+    {
+      "index": 10,
+      "fullText": "Der Kater miaute erschrocken auf und sprang eilig zur Seite.",
+      "appText": "Der Kater miaute erschrocken auf und sprang eilig zur Seite.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s10.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Der",
+          "startMs": 50,
+          "endMs": 220
+        },
+        {
+          "word": "Kater",
+          "startMs": 220,
+          "endMs": 660
+        },
+        {
+          "word": "miaute",
+          "startMs": 660,
+          "endMs": 1280
+        },
+        {
+          "word": "erschrocken",
+          "startMs": 1280,
+          "endMs": 1950
+        },
+        {
+          "word": "auf",
+          "startMs": 1950,
+          "endMs": 2420
+        },
+        {
+          "word": "und",
+          "startMs": 2680,
+          "endMs": 2880
+        },
+        {
+          "word": "sprang",
+          "startMs": 2880,
+          "endMs": 3270
+        },
+        {
+          "word": "eilig",
+          "startMs": 3270,
+          "endMs": 3720
+        },
+        {
+          "word": "zur",
+          "startMs": 3720,
+          "endMs": 3970
+        },
+        {
+          "word": "Seite.",
+          "startMs": 3970,
+          "endMs": 4540
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 11,
+      "fullText": "Durch den wilden Schwung verlor der Winzling plötzlich den Halt.",
+      "appText": "Durch den wilden Schwung verlor der Winzling plötzlich den Halt.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s11.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Durch",
+          "startMs": 80,
+          "endMs": 380
+        },
+        {
+          "word": "den",
+          "startMs": 380,
+          "endMs": 540
+        },
+        {
+          "word": "wilden",
+          "startMs": 540,
+          "endMs": 1040
+        },
+        {
+          "word": "Schwung",
+          "startMs": 1040,
+          "endMs": 1760
+        },
+        {
+          "word": "verlor",
+          "startMs": 2000,
+          "endMs": 2520
+        },
+        {
+          "word": "der",
+          "startMs": 2520,
+          "endMs": 2680
+        },
+        {
+          "word": "Winzling",
+          "startMs": 2680,
+          "endMs": 3280
+        },
+        {
+          "word": "plötzlich",
+          "startMs": 3280,
+          "endMs": 3840
+        },
+        {
+          "word": "den",
+          "startMs": 3840,
+          "endMs": 4000
+        },
+        {
+          "word": "Halt.",
+          "startMs": 4000,
+          "endMs": 4560
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 12,
+      "fullText": "Er taumelte ungeschickt und überschlug sich mehrmals in der Luft.",
+      "appText": "Er taumelte ungeschickt und überschlug sich mehrmals in der Luft.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s12.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Er",
+          "startMs": 260,
+          "endMs": 440
+        },
+        {
+          "word": "taumelte",
+          "startMs": 450,
+          "endMs": 1050
+        },
+        {
+          "word": "ungeschickt",
+          "startMs": 1150,
+          "endMs": 1950
+        },
+        {
+          "word": "und",
+          "startMs": 2050,
+          "endMs": 2190
+        },
+        {
+          "word": "überschlug",
+          "startMs": 2190,
+          "endMs": 2850
+        },
+        {
+          "word": "sich",
+          "startMs": 2850,
+          "endMs": 3120
+        },
+        {
+          "word": "mehrmals",
+          "startMs": 3200,
+          "endMs": 3820
+        },
+        {
+          "word": "in",
+          "startMs": 3880,
+          "endMs": 4010
+        },
+        {
+          "word": "der",
+          "startMs": 4010,
+          "endMs": 4150
+        },
+        {
+          "word": "Luft.",
+          "startMs": 4150,
+          "endMs": 4540
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 13,
+      "fullText": "Miro streckte sich weit nach vorn, doch er erreichte ihn nicht mehr rechtzeitig.",
+      "appText": "Miro streckte sich weit nach vorn, doch er erreichte ihn nicht mehr rechtzeitig.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s13.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Miro",
+          "startMs": 40,
+          "endMs": 450
+        },
+        {
+          "word": "streckte",
+          "startMs": 450,
+          "endMs": 1050
+        },
+        {
+          "word": "sich",
+          "startMs": 1050,
+          "endMs": 1320
+        },
+        {
+          "word": "weit",
+          "startMs": 1320,
+          "endMs": 1780
+        },
+        {
+          "word": "nach",
+          "startMs": 1780,
+          "endMs": 2020
+        },
+        {
+          "word": "vorn,",
+          "startMs": 2020,
+          "endMs": 2450
+        },
+        {
+          "word": "doch",
+          "startMs": 3030,
+          "endMs": 3270
+        },
+        {
+          "word": "er",
+          "startMs": 3270,
+          "endMs": 3420
+        },
+        {
+          "word": "erreichte",
+          "startMs": 3420,
+          "endMs": 3960
+        },
+        {
+          "word": "ihn",
+          "startMs": 3960,
+          "endMs": 4150
+        },
+        {
+          "word": "nicht",
+          "startMs": 4150,
+          "endMs": 4410
+        },
+        {
+          "word": "mehr",
+          "startMs": 4410,
+          "endMs": 4660
+        },
+        {
+          "word": "rechtzeitig.",
+          "startMs": 4660,
+          "endMs": 5560
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 14,
+      "fullText": "Schnurstracks steuerte der kleine Drache auf das schwarze Loch zu.",
+      "appText": "Schnurstracks steuerte der kleine Drache auf das schwarze Loch zu.",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s14.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Schnurstracks",
+          "startMs": 80,
+          "endMs": 900
+        },
+        {
+          "word": "steuerte",
+          "startMs": 940,
+          "endMs": 1540
+        },
+        {
+          "word": "der",
+          "startMs": 1560,
+          "endMs": 1720
+        },
+        {
+          "word": "kleine",
+          "startMs": 1720,
+          "endMs": 2120
+        },
+        {
+          "word": "Drache",
+          "startMs": 2120,
+          "endMs": 2660
+        },
+        {
+          "word": "auf",
+          "startMs": 2820,
+          "endMs": 3060
+        },
+        {
+          "word": "das",
+          "startMs": 3060,
+          "endMs": 3240
+        },
+        {
+          "word": "schwarze",
+          "startMs": 3240,
+          "endMs": 3740
+        },
+        {
+          "word": "Loch",
+          "startMs": 3740,
+          "endMs": 4120
+        },
+        {
+          "word": "zu.",
+          "startMs": 4120,
+          "endMs": 4480
+        }
+      ],
+      "targetWord": null
+    },
+    {
+      "index": 15,
+      "fullText": "Genau dort wartete mit weit geöffneter Klappe der alte Ofen.",
+      "appText": "Genau dort wartete mit weit geöffneter Klappe der alte",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s15.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Genau",
+          "startMs": 100,
+          "endMs": 580
+        },
+        {
+          "word": "dort",
+          "startMs": 720,
+          "endMs": 1120
+        },
+        {
+          "word": "wartete",
+          "startMs": 1250,
+          "endMs": 1780
+        },
+        {
+          "word": "mit",
+          "startMs": 1880,
+          "endMs": 2060
+        },
+        {
+          "word": "weit",
+          "startMs": 2160,
+          "endMs": 2520
+        },
+        {
+          "word": "geöffneter",
+          "startMs": 2580,
+          "endMs": 3220
+        },
+        {
+          "word": "Klappe",
+          "startMs": 3300,
+          "endMs": 3760
+        },
+        {
+          "word": "der",
+          "startMs": 3820,
+          "endMs": 3980
+        },
+        {
+          "word": "alte",
+          "startMs": 4040,
+          "endMs": 4400
+        }
+      ],
+      "targetWord": {
+        "word": "Ofen",
+        "punctuation": ".",
+        "syllables": [
+          "O",
+          "fen"
+        ],
+        "helpSyllable1Audio": "audio/books/drachen_zauberer/stufe-1/help/Ofen_syl1.mp3",
+        "helpFullAudio": "audio/books/drachen_zauberer/stufe-1/help/Ofen_full.mp3"
+      }
+    },
+    {
+      "index": 16,
+      "fullText": "Wird Miro seinen neuen Freund noch im letzten Augenblick vor dem Sturz bewahren?",
+      "appText": "Wird Miro seinen neuen Freund noch im letzten Augenblick vor dem Sturz bewahren?",
+      "appAudioFile": "audio/books/drachen_zauberer/stufe-1/app_c03_s16.mp3",
+      "appWordTimestamps": [
+        {
+          "word": "Wird",
+          "startMs": 0,
+          "endMs": 240
+        },
+        {
+          "word": "Miro",
+          "startMs": 240,
+          "endMs": 720
+        },
+        {
+          "word": "seinen",
+          "startMs": 720,
+          "endMs": 1160
+        },
+        {
+          "word": "neuen",
+          "startMs": 1160,
+          "endMs": 1460
+        },
+        {
+          "word": "Freund",
+          "startMs": 1460,
+          "endMs": 1950
+        },
+        {
+          "word": "noch",
+          "startMs": 1950,
+          "endMs": 2220
+        },
+        {
+          "word": "im",
+          "startMs": 2220,
+          "endMs": 2370
+        },
+        {
+          "word": "letzten",
+          "startMs": 2370,
+          "endMs": 2810
+        },
+        {
+          "word": "Augenblick",
+          "startMs": 2810,
+          "endMs": 3470
+        },
+        {
+          "word": "vor",
+          "startMs": 3470,
+          "endMs": 3730
+        },
+        {
+          "word": "dem",
+          "startMs": 3730,
+          "endMs": 3910
+        },
+        {
+          "word": "Sturz",
+          "startMs": 3910,
+          "endMs": 4440
+        },
+        {
+          "word": "bewahren?",
+          "startMs": 4440,
+          "endMs": 5180
+        }
+      ],
+      "targetWord": null
+    }
+  ]
+}

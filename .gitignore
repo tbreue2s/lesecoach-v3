@@ -35,3 +35,10 @@
 .kittify/workspaces/
 .worktrees/
 kitty-ops/ops-index.jsonl
+
+# Project
+node_modules/
+dist/
+.env
+.DS_Store
+public/audio/.tmp_build/
